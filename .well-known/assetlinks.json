@@ -1,8 +1,26 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.amiermohamed862_ui.twa",
-        "sha256_cert_fingerprints": ["4E:F7:8C:EC:4A:D3:14:45:0B:B8:72:02:D9:F7:3C:00:00:B4:4C:A5:2D:DB:C9:AC:8B:C8:87:0B:75:2A:25:07"]
-      }
-    }]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.amiermohamed862_ui.twa",
+      "sha256_cert_fingerprints": [
+        "4E:F7:8C:EC:4A:D3:14:45:0B:B8:72:02:D9:F7:3C:00:00:B4:4C:A5:2D:DB:C9:AC:8B:C8:87:0B:75:2A:25:07"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.amiermohamed.fantasyalarab",
+      "sha256_cert_fingerprints": [
+        "80:EC:9B:09:13:87:EE:1B:29:91:7A:E9:C9:E0:50:F8:9C:69:F3:26:34:B5:6A:AB:1E:2E:BB:D8:46:AC:9E:43"
+      ]
+    }
+  }
+]
